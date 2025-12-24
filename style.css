@@ -1,0 +1,76 @@
+.color {
+    background-color: blueviolet;
+}
+
+#first {
+    color: blue;
+}
+
+.background-red {
+    color: rgb(107, 55, 55);
+}
+.font {
+    font-weight: bold;
+}
+  header .background-red .font {
+    font-weight: bolder;
+ }
+  header div .color {
+    font-weight: bolder;
+  }
+
+   header div .font {
+    background-color: chartreuse; 
+    color: black;
+   }
+   header{
+    color: dimgray;
+   }
+   .color {
+    content: icon;
+   }
+ li span {
+  color: blue;
+ }
+li span {
+  background-color: chocolate;
+}
+li:hover {
+  background-color: lawngreen;
+}
+
+ul li :first-child{
+  color: darkcyan;
+}
+
+li::before {
+  content: "list morad";
+}
+li::after {
+  content: "mooooooooraaad";
+}
+p::first-letter {
+  font-weight: bold;
+  color: rgb(133, 6, 6);
+}
+ul p {
+  background-color: cornflowerblue;
+  padding-top: 3%;
+  padding-left: 2%;
+  padding-bottom: 10;
+  padding-right: 10;
+  font-weight: bolder;
+  background-position: 60vh;
+  border-width: 10px;
+  border-style: solid;
+  border-color: rgb(128, 36, 36);
+
+  border : 3px solid crimson;
+
+
+
+  margin: 40px 20px 10px 40px;
+
+  width: 250px;
+  height: 200px;
+}
